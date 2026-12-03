@@ -20,7 +20,7 @@ This five-person capstone tested whether daily financial-news sentiment adds use
 
 The evidence is mixed and mostly cautious. Some finance-specific sentiment features appear useful in selected periods, but classification accuracy remains near chance, return models show limited improvement over a historical-mean benchmark, and strategy performance changes materially with market regime, threshold choice, and transaction assumptions.
 
-The strongest balanced accuracy was 51.4%. In one reported test-period backtest, the FinBERT logistic strategy returned 13.1%, compared with 7.0% for buy-and-hold. That result is presented with its sensitivity checks rather than as evidence of a stable trading edge.
+The strongest balanced accuracy was 51.4%. In one reported test-period backtest, the FinBERT logistic strategy returned 13.1%, compared with 7.0% for buy-and-hold. It was invested on 64.8% of days, made 134 position changes, had a maximum drawdown of 15.2%, and produced a reported Sharpe ratio of 0.453; buy-and-hold had a 25.4% maximum drawdown and a Sharpe ratio of 0.261. These figures describe one selected test configuration and are presented with threshold, regime, and transaction-cost sensitivity rather than as evidence of a stable trading edge.
 
 ## Explore the results
 

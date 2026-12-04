@@ -27,7 +27,7 @@
 打开 [`site/index.html`](site/index.html) 可查看静态交互总结，包括情绪方法比较、测试集 ROC、不同市场状态下的回测、稳健性检查和收益预测。
 
 - [六页顶点项目报告](report/capstone-report.pdf)
-- [个人贡献与材料说明](docs/contribution-and-availability.md)
+- [个人贡献](docs/contribution.md)
 
 ## 个人职责
 

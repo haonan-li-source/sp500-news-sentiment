@@ -27,7 +27,7 @@ The strongest balanced accuracy was 51.4%. In one reported test-period backtest,
 Open [`site/index.html`](site/index.html) for the static interactive summary. It includes sentiment-method comparisons, test ROC curves, regime-level returns, robustness checks, and return-model predictions.
 
 - [Six-page capstone report](report/capstone-report.pdf)
-- [Contribution and availability note](docs/contribution-and-availability.md)
+- [My contribution](docs/contribution.md)
 
 ## My contribution
 

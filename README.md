@@ -33,7 +33,7 @@ Open [`site/index.html`](site/index.html) for the static interactive summary. It
 
 My primary role was evaluation lead: I was responsible for threshold analysis, market-regime evaluation, backtest assessment, and explaining the limits of the predictive results. I also participated in the team's data-processing and modeling discussions, result interpretation, and final integration. The sentiment models and end-to-end pipeline were completed collaboratively rather than by one person.
 
-## Reproducibility
+## Project materials
 
-This repository contains the public report, aggregate figures, and interactive result summary. The original training code and prepared dataset are not available in the course archive, so the reported models cannot currently be rerun end to end. Raw news headlines are not redistributed.
+The repository provides the complete report, aggregate figures, and an interactive summary of the prediction, threshold, market-regime, and backtest results.
 

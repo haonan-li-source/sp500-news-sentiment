@@ -4,7 +4,9 @@
 
 This five-person capstone tested whether daily financial-news sentiment adds useful information for next-day S&P 500 direction and returns. The project uses time-aware evaluation and reports weak or unstable signals directly instead of selecting only favorable backtests.
 
-![Summary of the sentiment-analysis results](site/assets/figures/sentiment_analysis_summary.png)
+![Overview of the S&P 500 news-sentiment research dashboard](site/assets/figures/dashboard-overview.png)
+
+*The project dashboard brings the research question, sample scale, strongest reported results, and the central caution into one view.*
 
 ## Data and methods
 
@@ -21,6 +23,16 @@ This five-person capstone tested whether daily financial-news sentiment adds use
 The evidence is mixed and mostly cautious. Some finance-specific sentiment features appear useful in selected periods, but classification accuracy remains near chance, return models show limited improvement over a historical-mean benchmark, and strategy performance changes materially with market regime, threshold choice, and transaction assumptions.
 
 The strongest balanced accuracy was 51.4%. In one reported test-period backtest, the FinBERT logistic strategy returned 13.1%, compared with 7.0% for buy-and-hold. It was invested on 64.8% of days, made 134 position changes, had a maximum drawdown of 15.2%, and produced a reported Sharpe ratio of 0.453; buy-and-hold had a 25.4% maximum drawdown and a Sharpe ratio of 0.261. These figures describe one selected test configuration and are presented with threshold, regime, and transaction-cost sensitivity rather than as evidence of a stable trading edge.
+
+## Prediction behavior
+
+The continuous-return model captured some broad directional shifts but substantially smoothed short-term volatility. The gap between the rolling prediction and realized return reinforces the main conclusion: headline sentiment alone does not provide a reliable next-day forecasting signal.
+
+<p align="center">
+  <img src="site/assets/figures/fig9_return_model_predictions.png" alt="Rolling actual and predicted next-day S&P 500 returns" width="900">
+</p>
+
+<p align="center"><em>Twenty-day rolling means of realized and predicted next-day returns on the held-out test period.</em></p>
 
 ## Explore the results
 

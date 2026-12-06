@@ -2,6 +2,8 @@
 
 # Does Financial News Sentiment Move the S&P 500?
 
+[Read the capstone report](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/sp500-capstone-report.pdf) · [Open the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+
 This five-person capstone tested whether daily financial-news sentiment adds useful information for next-day S&P 500 direction and returns. The project uses time-aware evaluation and reports weak or unstable signals directly instead of selecting only favorable backtests.
 
 ![Overview of the S&P 500 news-sentiment research dashboard](site/assets/figures/dashboard-overview.png)
@@ -36,9 +38,8 @@ The continuous-return model captured some broad directional shifts but substanti
 
 ## Explore the results
 
-Open [`site/index.html`](site/index.html) for the static interactive summary. It includes sentiment-method comparisons, test ROC curves, regime-level returns, robustness checks, and return-model predictions.
+The interactive dashboard includes sentiment-method comparisons, test ROC curves, regime-level returns, robustness checks, and return-model predictions.
 
-- [Six-page capstone report](report/capstone-report.pdf)
 - [My contribution](docs/contribution.md)
 
 ## My contribution

@@ -2,6 +2,8 @@
 
 # 金融新闻情绪是否影响标普 500
 
+[阅读英文项目报告](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/sp500-capstone-report.pdf) · [打开交互看板](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+
 该五人顶点项目研究每日金融新闻情绪是否能为标普 500 次日涨跌和收益提供额外信息。项目采用时间顺序评估，并如实报告较弱或不稳定的信号，而不是只展示表现最好的回测。
 
 ![标普 500 新闻情绪研究交互网页概览](site/assets/figures/dashboard-overview.png)
@@ -36,9 +38,8 @@
 
 ## 查看成果
 
-打开 [`site/index.html`](site/index.html) 可查看静态交互总结，包括情绪方法比较、测试集 ROC、不同市场状态下的回测、稳健性检查和收益预测。
+交互看板包括情绪方法比较、测试集 ROC、不同市场状态下的回测、稳健性检查和收益预测。
 
-- [六页顶点项目报告](report/capstone-report.pdf)
 - [个人贡献](docs/contribution.md)
 
 ## 个人职责

@@ -2,7 +2,7 @@
 
 # Does Financial News Sentiment Move the S&P 500?
 
-[Read the capstone report](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/sp500-capstone-report.pdf) · [Open the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
+[S&P 500 News Sentiment Capstone Report (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/sp500-capstone-report.pdf) · [Open the interactive dashboard](https://haonan-li-source.github.io/lihaonan.github.io/demos/sp500-sentiment/)
 
 This five-person capstone tested whether daily financial-news sentiment adds useful information for next-day S&P 500 direction and returns. The project uses time-aware evaluation and reports weak or unstable signals directly instead of selecting only favorable backtests.
 
